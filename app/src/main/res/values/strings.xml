@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">CamView Pro</string>
+
+    <!-- Navigation -->
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Monitor & Multi-View -->
+    <string name="monitor_title">Live Monitor</string>
+    <string name="empty_cameras_title">No Wi-Fi Cameras Added</string>
+    <string name="empty_cameras_body">Connect your tablet to the camera\'s Wi-Fi hotspot (such as 192.168.4.1) or your home router, then scan your local network or add a stream URL.</string>
+    <string name="action_scan_wifi">Scan Local Wi-Fi</string>
+    <string name="action_add_camera">Add Camera</string>
+    <string name="layout_single">1x1</string>
+    <string name="layout_quad">2x2</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_offline">OFFLINE</string>
+    <string name="status_motion">MOTION</string>
+    <string name="status_recording">REC</string>
+
+    <!-- Camera Controls -->
+    <string name="action_snapshot">Snapshot</string>
+    <string name="action_record">Record</string>
+    <string name="action_stop_record">Stop</string>
+    <string name="action_motion_arm">Motion Alert</string>
+    <string name="action_flip_h">Mirror</string>
+    <string name="action_flip_v">Flip V</string>
+    <string name="action_rotate">Rotate 90°</string>
+    <string name="action_night_filter">Night Boost</string>
+    <string name="action_fullscreen">Fullscreen</string>
+    <string name="action_reconnect">Reconnect</string>
+    <string name="action_edit_camera">Edit</string>
+    <string name="action_delete_camera">Remove</string>
+    <string name="action_reset_zoom">Reset Zoom</string>
+    <string name="action_auxiliary_cgi">Aux Trigger</string>
+
+    <!-- Add / Edit Camera -->
+    <string name="add_camera_title">Add Wi-Fi Camera</string>
+    <string name="edit_camera_title">Edit Camera</string>
+    <string name="field_camera_name">Camera Name</string>
+    <string name="field_stream_url">Stream URL</string>
+    <string name="field_protocol">Stream Protocol</string>
+    <string name="field_username">Username (Optional)</string>
+    <string name="field_password">Password (Optional)</string>
+    <string name="field_cgi_url">Auxiliary CGI URL (Optional, e.g. LED / PTZ)</string>
+    <string name="preset_label">Quick Presets</string>
+    <string name="save_camera">Save Camera</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- LAN Discovery -->
+    <string name="discover_title">LAN Camera Scanner</string>
+    <string name="discover_subtitle">Probes your tablet\'s local Wi-Fi subnet for common MJPEG, Snapshot, and RTSP camera ports (80, 81, 554, 8080, 8081, 8554).</string>
+    <string name="scan_start">Start Network Scan</string>
+    <string name="scan_stop">Stop Scan</string>
+    <string name="ap_quick_connect_title">Mini Wi-Fi Cam AP Mode</string>
+    <string name="ap_quick_connect_body">If your tablet is connected directly to a mini camera\'s Wi-Fi hotspot, tap below to probe standard AP gateway addresses (192.168.4.1, 192.168.1.1, 192.168.10.1).</string>
+    <string name="probe_ap_gateway">Probe AP Gateway</string>
+
+    <!-- Vault -->
+    <string name="vault_title">Snapshots &amp; Clips</string>
+    <string name="tab_snapshots">Snapshots</string>
+    <string name="tab_clips">Motion Clips</string>
+    <string name="vault_empty_title">No Captures Yet</string>
+    <string name="vault_empty_body">Snapshots, motion-triggered captures, and recorded frame clips appear here for instant review and sharing.</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Monitor Settings</string>
+    <string name="setting_keep_screen_on">Always-On Tablet Monitor</string>
+    <string name="setting_keep_screen_on_desc">Prevent the tablet screen from sleeping during live surveillance.</string>
+    <string name="setting_motion_sound">Audible Motion Alert</string>
+    <string name="setting_motion_sound_desc">Play an alert tone when an armed camera detects movement.</string>
+    <string name="setting_motion_auto_snap">Auto-Save Motion Snapshot</string>
+    <string name="setting_motion_auto_snap_desc">Automatically capture a snapshot when motion exceeds threshold.</string>
+    <string name="setting_motion_sensitivity">Motion Sensitivity</string>
+    <string name="setting_osd_overlay">Show Timestamp &amp; FPS HUD</string>
+    <string name="setting_osd_overlay_desc">Overlay live clock, FPS, and frame resolution on video tiles.</string>
+    <string name="setting_dark_theme">Surveillance Dark Mode</string>
+    <string name="setting_dark_theme_desc">High-contrast dark interface tailored for dedicated tablet monitors.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "CamView Pro",
+  "description": "Wi-Fi IP camera monitor and multi-view surveillance viewer optimized for Android 5.1+ tablets, supporting MJPEG, RTSP, HLS, LAN discovery, motion alerts, and snapshots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
